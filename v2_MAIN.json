@@ -1,0 +1,261 @@
+[
+  {
+    "#": "COMPETENCY 1:  PROBLEM SOLVING",
+    "LDM Skill": NaN,
+    "Building Block": NaN,
+    "Description": NaN,
+    "Main Cognitive Mechanisms": NaN
+  },
+  {
+    "#": "1.1",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Problem framing",
+    "Description": "Diagnose the root cause of the problem.\nScope it appropriately before any solutioning.\nArticulate actionable objectives to guide the work.",
+    "Main Cognitive Mechanisms": "Framing, Abstraction, Decomposition, Counterfactual Thinking"
+  },
+  {
+    "#": "1.2",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Problem decomposition and structuring",
+    "Description": "Enable a systematic and comprehensive analysis of all the elements of a complex issue.\nApproach complex issues by breaking them down into manageable parts.",
+    "Main Cognitive Mechanisms": "Decomposition, Abstraction, Causal Reasoning"
+  },
+  {
+    "#": "1.3",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Approach selection and planning",
+    "Description": "Prioritize goals according to the highest alignment with the problem framing and impact aspiration.\nSelect a method to solve the problem that best matches the problem archetype.\nSurface the tasks, issues, or opportunities that require attention and choose how to address them. \nSequence steps, allocate resources, design contingencies, and make the approach explicit.",
+    "Main Cognitive Mechanisms": "Trade-off Analysis, Mental Simulation, Scenario Forecasting"
+  },
+  {
+    "#": "1.4",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Testing hypotheses",
+    "Description": "Systematically formulate testable hypotheses that can be proven or disproven. \nCollect the relevant, valid evidence required to prove or disprove the hypothesis.",
+    "Main Cognitive Mechanisms": "Abductive Reasoning, Counterfactual Thinking, Information Evaluation, Error Detection"
+  },
+  {
+    "#": "1.5",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Bias mitigation",
+    "Description": "Integrating diverse viewpoints while mitigating personal or group cognitive biases to enhance objectivity and inclusivity. \nActively seek diverse perspectives to surface blind spots and strengthen decision-making.",
+    "Main Cognitive Mechanisms": "Cognitive Bias Recognition, Cognitive Flexibility, Identity Decoupling, Reflection"
+  },
+  {
+    "#": "1.6",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Evidence collection and evaluation",
+    "Description": "Find the most relevant evidence needed to prove or disprove a hypothesis.\nInclude only credible information in the analysis.\nDetermine how much information is sufficient to make a decision.",
+    "Main Cognitive Mechanisms": "Information Evaluation, Cognitive Bias Recognition, Diagnosis"
+  },
+  {
+    "#": "1.7",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Adaptive strategy",
+    "Description": "Respond to new information by reprioritizing tasks based on their expected impact, urgency, and resource requirements.\nMake informed trade-offs and decisions when time, information, or resources are limited.",
+    "Main Cognitive Mechanisms": "Cognitive Flexibility, Error Detection, Mental Simulation, Scenario Forecasting"
+  },
+  {
+    "#": "1.8",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Solutioning",
+    "Description": "Ideate, compare, and refine possible solution paths to solve the problem. \nIdentify leverage points, strategic opportunities, and potential solutions implied by the project framing. \nAssess feasibility, risks, and impact to choose among alternatives.",
+    "Main Cognitive Mechanisms": "Convergent Thinking, Divergent Thinking, Analogical Reasoning, Trade-off Analysis"
+  },
+  {
+    "#": "1.9",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Insight synthesis",
+    "Description": "Integrate diverse data and perspectives to form coherent, actionable insights that inform decisions.",
+    "Main Cognitive Mechanisms": "Synthesis, Pattern Recognition, Abstraction, Causal Reasoning"
+  },
+  {
+    "#": "1.10",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Complex decision-making",
+    "Description": "Making trade-offs and decisions when time, information, or resources are limited. \nChoosing a course of action when outcomes are probabilistic, information is incomplete, and waiting is also a choice. Proactively monitoring and managing risk. Holding others accountable as well.\n",
+    "Main Cognitive Mechanisms": "Trade-off Analysis, Uncertainty Management, Mental Simulation, Cognitive Bias Recognition"
+  },
+  {
+    "#": "1.11",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Outcome evaluation",
+    "Description": "Assess whether the solution worked, whether it solved the right problem, and what to carry forward into future practice.",
+    "Main Cognitive Mechanisms": "Error Detection, Reflection, Causal Reasoning, Information Evaluation"
+  },
+  {
+    "#": "1.12",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Foresight",
+    "Description": "Anticipate long-term implications, risks, and opportunities that enhance the strategic impact of recommendations.",
+    "Main Cognitive Mechanisms": "Scenario Forecasting, Mental Simulation, Counterfactual Thinking, Pattern Recognition"
+  },
+  {
+    "#": "1.13",
+    "LDM Skill": "Solves Problems | Leads Problem Solving",
+    "Building Block": "Implementation planning",
+    "Description": "Translate recommendations into actionable, sequenced implementation plans with defined success metrics and accountability.\nCarry the solution through to completion, adapting to the friction encountered along the way.",
+    "Main Cognitive Mechanisms": "Decomposition, Mental Simulation, Trade-off Analysis, Scenario Forecasting"
+  },
+  {
+    "#": "COMPETENCY 2:  COMMUNICATION",
+    "LDM Skill": NaN,
+    "Building Block": NaN,
+    "Description": NaN,
+    "Main Cognitive Mechanisms": NaN
+  },
+  {
+    "#": "2.1",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Audience evaluation",
+    "Description": "Recognize the knowledge, values, motivations, emotional state, and decision authority of the audience before and during the communication act. \nAnticipate the audience’s expectations, priorities, and context. ",
+    "Main Cognitive Mechanisms": "Audience Modeling, Perspective-Taking, Emotional State Recognition"
+  },
+  {
+    "#": "2.2",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Message framing",
+    "Description": "Recognize that the same facts can be presented through different lenses, and choose the frame that is both honest and most likely to be received as intended.",
+    "Main Cognitive Mechanisms": "Framing, Abstraction, Audience Modeling"
+  },
+  {
+    "#": "2.3",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Message structuring",
+    "Description": "Deliberately structure content or ideas so that the sequence, emphasis, and disclosure logic serve the audience's processing needs and the communicator's goals.\nCommunicate with precision and efficiency, using a clear, top-down message flow.",
+    "Main Cognitive Mechanisms": "Decomposition, Framing, Audience Modeling"
+  },
+  {
+    "#": "2.4",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Storytelling",
+    "Description": "Use story — with tension and resolution — as a vehicle for meaning-making, not as decoration appended to argument. Deliberately choosing language, tone, and pacing to convey the message.",
+    "Main Cognitive Mechanisms": "Causal Reasoning, Framing, Analogical Reasoning, Audience Modeling"
+  },
+  {
+    "#": "2.5",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Emotional calibration",
+    "Description": "Calibrate the warmth, directness, formality, and emotional texture of communication to fit the relational and situational context. Perceiving and interpreting verbal, nonverbal, and contextual cues to discern meaning, intent, and emotion, responding appropriately to sustain mutual clarity and connection.\n\"Read the room\" and flex tone, style, and delivery to maintain attention and connection.",
+    "Main Cognitive Mechanisms": "Emotional State Recognition, Self-Regulation, Perspective-Taking"
+  },
+  {
+    "#": "2.6",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Adaptive strategy",
+    "Description": "Respond to others’ perspectives. Diagnose the source of pushback — cognitive, emotional, or political — and respond in a way that addresses the underlying driver rather than only the surface objection. \nTreat communication as a learning loop: design for feedback, read real-time signals, and incorporate what you learn into subsequent interactions.",
+    "Main Cognitive Mechanisms": "Cognitive Flexibility, Error Detection, Audience Modeling, Emotional State Recognition"
+  },
+  {
+    "#": "2.7",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Channel and medium use",
+    "Description": "Choose the right communication form based on message complexity, relationship tone, and desired outcome.",
+    "Main Cognitive Mechanisms": "Audience Modeling, Trade-off Analysis"
+  },
+  {
+    "#": "2.8",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Building trust",
+    "Description": "Ensure factual precision, internal consistency, and clarity of language.\nMaintain full attention, minimize distraction, and signal genuine engagement to support understanding and respect in conversation.\nActively manage the dimensions of trustworthiness — expertise, reliability, benevolence, integrity — as a long-term communication asset.",
+    "Main Cognitive Mechanisms": "Trust Calibration, Self-Regulation, Emotional State Recognition, Perspective-Taking"
+  },
+  {
+    "#": "2.9",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Facilitating group communication",
+    "Description": "Guide discussions by balancing contributions, listening, and adapting to the context or participants. \nManage the flow and dynamics of the dialogue --balancing voices, tone, and process to maintain progress and inclusion.",
+    "Main Cognitive Mechanisms": "Perspective-Taking, Self-Regulation, Emotional State Recognition, Framing, Identity Decoupling"
+  },
+  {
+    "#": "2.10",
+    "LDM Skill": "Communicates Effectively | Creates Compelling Communications",
+    "Building Block": "Presenting",
+    "Description": "Deliver findings, recommendations, and ideas to live audiences with clarity, confidence, and presence.\nAdapt delivery in real time based on audience reactions, questions, and energy in the room.",
+    "Main Cognitive Mechanisms": "Audience Modeling, Framing, Self-Regulation, Uncertainty Management"
+  },
+  {
+    "#": "COMPETENCY 3:  BUILDING RELATIONSHIPS & COUNSELING CLIENTS",
+    "LDM Skill": NaN,
+    "Building Block": NaN,
+    "Description": NaN,
+    "Main Cognitive Mechanisms": NaN
+  },
+  {
+    "#": "3.1",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Creating psychological safety",
+    "Description": "Create the relational conditions in which a client feels safe enough to be honest about their real situation, fears, uncertainties, and what they actually need.",
+    "Main Cognitive Mechanisms": "Self-Regulation, Emotional State Recognition, Perspective-Taking, Identity Decoupling"
+  },
+  {
+    "#": "3.2",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Asking questions and listening actively ",
+    "Description": "Use questions not primarily to gather information but to expand the client's thinking, challenge assumptions, and open new perspectives. \nProcess what is said, how it is said, and what is withheld to arrive at a full picture of the client's experience.",
+    "Main Cognitive Mechanisms": "Abductive Reasoning, Perspective-Taking, Emotional State Recognition, Error Detection"
+  },
+  {
+    "#": "3.3",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Diagnosing underlying needs",
+    "Description": "Distinguishing presenting requests from underlying needs, and surface symptoms from systemic causes, before any advice or action is offered.",
+    "Main Cognitive Mechanisms": "Diagnosis, Abductive Reasoning, Pattern Recognition, Perspective-Taking"
+  },
+  {
+    "#": "3.4",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Building trust",
+    "Description": "Actively manage the dimensions of trustworthiness — expertise, reliability, benevolence, integrity — across the full arc of a relationship, not just at its start.",
+    "Main Cognitive Mechanisms": "Trust Calibration, Self-Regulation, Emotional State Recognition, Perspective-Taking"
+  },
+  {
+    "#": "3.5",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Guiding client decision making ",
+    "Description": "Support clients in making high-qualitiy decisions under uncertainty while maintaining ownership and accountability ",
+    "Main Cognitive Mechanisms": "Trade-off Analysis, Framing, Audience Modeling, Uncertainty Management"
+  },
+  {
+    "#": "3.6",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Having/Navigating difficult conversations",
+    "Description": "Engage constructively in moments of tension, resistance or misalignment by addressing underlying concerns while maintaining trust and forward momentum",
+    "Main Cognitive Mechanisms": "Self-Regulation, Emotional State Recognition, Identity Decoupling, Uncertainty Management, Framing"
+  },
+  {
+    "#": "3.7",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Framing insights for impact ",
+    "Description": "Translate analysis and insights into perspectives that shift how the client understands the situation and what they view as important",
+    "Main Cognitive Mechanisms": "Framing, Audience Modeling, Abstraction, Synthesis"
+  },
+  {
+    "#": "3.8",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Interpreting client context",
+    "Description": "Holding the client's individual situation and their organisational, cultural, and relational ecosystem simultaneously in view when diagnosing and advising.",
+    "Main Cognitive Mechanisms": "Pattern Recognition, Perspective-Taking, Causal Reasoning, Synthesis"
+  },
+  {
+    "#": "3.9",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Building and maintaining a network",
+    "Description": "Build and sustain a client network.\nProactively cultivate relationships beyond active engagements to generate trust, referrals, and future opportunities.",
+    "Main Cognitive Mechanisms": "Trust Calibration, Audience Modeling, Perspective-Taking"
+  },
+  {
+    "#": "3.10",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Delivers high-quality client outcomes",
+    "Description": "Translate analysis and recommendations into tangible outcomes that create measurable value for the client",
+    "Main Cognitive Mechanisms": "Trade-off Analysis, Error Detection, Reflection, Diagnosis"
+  },
+  {
+    "#": "3.11",
+    "LDM Skill": "Builds Relationships | Counsels Clients",
+    "Building Block": "Generating distinctive insights",
+    "Description": "Bring relevant perspectives, insights, and connections that expand the client’s thinking beyond the immediate scope of work",
+    "Main Cognitive Mechanisms": "Divergent Thinking, Analogical Reasoning, Pattern Recognition, Abstraction"
+  }
+]
